@@ -1,6 +1,8 @@
 from datetime import datetime
 import requests
 
+
+
 log_data = ["User logged in", "User updated profile", "Report exported"]
 filename = f"log_{datetime.now().strftime('%Y%m%d')}.txt"
 
@@ -15,6 +17,9 @@ def fetch_data():
     if response.status_code == 200:
         return response.json()
     return {}
+
+
+''
 
 if __name__ == "__main__":
     post = fetch_data()
